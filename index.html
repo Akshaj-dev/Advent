@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>for mom</title>
+</head>
+<body>
+    <h1 class="title">a little something for you, mom</h1>
+
+    <div class="stage">
+
+        <!-- top drawer: the note -->
+        <div class="drawer" id="website-drawer">
+            <div class="pull" id="pull-top"></div>
+            <h2>dear mom,</h2>
+            <p>for 16 years you've been my safe place, my biggest cheerleader and my strength. everything good in me started with you. thank you. i love you.</p>
+        </div>
+
+        <!-- left drawer: photo -->
+        <div class="drawer" id="drawing-drawer">
+            <div class="pull" id="pull-left"></div>
+            <figure class="polaroid">
+                <img src="images/photo.jpg" alt="me and mom">
+                <figcaption>me and you, always</figcaption>
+            </figure>
+        </div>
+
+        <!-- center drawer: special place -->
+        <div class="drawer" id="map-drawer">
+            <h2>my favourite place</h2>
+            <p>it was never a place on a map. it's wherever you are. home is you, mom.</p>
+        </div>
+
+        <!-- right drawer: list -->
+        <div class="drawer" id="list-drawer">
+            <div class="pull" id="pull-right"></div>
+            <h2>why i love you</h2>
+            <ul>
+                <li>your hugs</li>
+                <li>your patience</li>
+                <li>how you listen</li>
+                <li>your late nights</li>
+                <li>believing in me</li>
+                <li>being my mom</li>
+            </ul>
+        </div>
+
+        <!-- bottom drawer: song -->
+        <div class="drawer" id="song-drawer">
+            <div class="pull" id="pull-bottom"></div>
+            <h2>our song</h2>
+            <p>this one's for you, mom</p>
+            <audio controls src="song.mp3"></audio>
+        </div>
+
+        <div class="desk">
+            <div class="object" id="website"></div>
+            <div class="object" id="drawing"></div>
+            <div class="object" id="map"></div>
+            <div class="object" id="list"></div>
+            <div class="object" id="song"></div>
+            <div class="magnifying-glass"></div>
+        </div>  
+    </div>
+
+    <p class="hint">use the arrow keys to move the glass</p>
+    <script src="script.js"></script>
+</body>
+</html> 
