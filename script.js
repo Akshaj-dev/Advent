@@ -10,7 +10,7 @@ let y = 0;
 // 3. when a key is pressed...
 document.onkeydown = function (event) {
     // a. ignore keys that aren't arrows
-    if (!event.key.includes("Arrow")) return;
+    if (!event.key.includes("Arrow")) return; 
 
     // b. update: change x and y
     if (event.key === "ArrowUp") y -= 10;

@@ -9,11 +9,11 @@ body {
     font-family: "Caveat", cursive;
     background-color: #12304a;
     background-image:
-        radial-gradient(ellipse at center, transparent 40%, rgba(5, 15, 30, 0.65)),
+        radial-gradient(ellipse at center, transparent 40%, rgba(16, 44, 90, 0.65)),
         radial-gradient(circle, rgba(255, 255, 255, 0.9) 2px, transparent 3px),
         radial-gradient(circle, rgba(255, 255, 255, 0.8) 1px, transparent 2px);
     background-size: 100% 100%, 90px 90px, 50px 50px;
-    animation: snow 14s linear infinite;
+    animation: snow 14s infinite;
 }
 
 @keyframes snow {
@@ -22,9 +22,9 @@ body {
     }
 }
 
-.title {
+.title {         
     position: fixed;
-    top: 18px;
+    top: 18px;         
     left: 0;
     right: 0;
     margin: 0;
